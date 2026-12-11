@@ -1,33 +1,36 @@
 # newtonsqrt
 
-Square root can be computed with multiplies and adds. newtonsqrt is Newton's method.
+Square root by Newton's method. Twenty iterations of `x = 0.5 * (x + n / x)`, starting from `x = n`.
 
-Field: Mathematics.
+```python
+import newtonsqrt
 
-## Run
-
+newtonsqrt.newton_sqrt(2)  # 1.414213562373095
+newtonsqrt.newton_sqrt(9)  # 3.0
+newtonsqrt.newton_sqrt(0)  # 0.0
 ```
-python newtonsqrt.py
-```
 
-## Output from this machine
+`python newtonsqrt.py` prints:
 
 ```
 1.414213562373095
 3.0
 ```
 
-## Test
+## What it does
+
+Negative input raises `ValueError`. Zero returns `0.0` without entering the loop, so it does not divide by zero. The iteration count defaults to 20 and can be passed in.
+
+The test checks `newton_sqrt(2)` against `math.sqrt(2)` to 9 decimal places, and `newton_sqrt(9)` against `3.0`.
+
+## Run the tests
 
 ```
 python -m unittest test_newtonsqrt.py
 ```
 
-Those tests passed before this commit.
-
 ## Limits
 
-- Standard library only.
-- No model weights and no network calls.
-- Later items in ROADMAP.md are not implemented.
+Square root only. No cube root, and the function does not report how many iterations it actually needed. Both are unchecked in `ROADMAP.md`. Standard library only.
 
+MIT.
