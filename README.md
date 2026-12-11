@@ -34,3 +34,16 @@ python -m unittest test_newtonsqrt.py
 Square root only. No cube root, and the function does not report how many iterations it actually needed. Both are unchecked in `ROADMAP.md`. Standard library only.
 
 MIT.
+## Arguments
+
+```
+python newtonsqrt.py 2
+```
+
+```
+1.414213562373095
+```
+
+No arguments still prints both examples above.
+
+`newton_cbrt(27)` uses `x = (2x + n / x^2) / 3` and returns `3.0`.

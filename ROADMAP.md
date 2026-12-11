@@ -8,7 +8,7 @@ Prepared before the code. v1 boxes are checked only after the tests pass.
 - [x] `python -m unittest test_newtonsqrt.py` passes
 
 ## Later
-- [ ] Cube root by the same iteration
+- [x] Cube root by the same iteration
 - [ ] A fixed iteration budget report
 
 ## Not in this repository

@@ -14,5 +14,8 @@ class T(unittest.TestCase):
             m.newton_sqrt(-1)
 
 
+    def test_cbrt(self):
+        self.assertAlmostEqual(m.newton_cbrt(27), 3.0, places=6)
+
 if __name__ == "__main__":
     unittest.main()
